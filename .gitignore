@@ -1,4 +1,16 @@
-.Rproj.user
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
+.Renviron
+.DS_Store
+.env
+.httr-oauth
+credentials/
+*credentials*.json
+*service-account*.json
+data/
+archive/
+*.zip
+*.log
+*.tmp
