@@ -1,6 +1,8 @@
 # MLB ABS Challenge Impact Analysis
 
-**Trevor Hammond · R · March 25–July 13, 2026 schedule window**
+**Trevor Hammond · R · August 2026 – December 2026 schedule window**
+
+[View the complete ABS Challenge Impact Analysis]https://trevorahammond.github.io/abs.html
 
 Edgar Quero won 34 of 68 eligible challenges. Tyler Stephenson won 62 of 82. Yet Quero accumulated slightly more estimated win probability across those attempts, **104.0 versus 100.8 percentage points**. His reversals averaged 3.06 points each, nearly double Stephenson’s 1.63.
 
@@ -55,4 +57,4 @@ The rankings reflect opportunities, sample size and leverage. Evaluating decisio
 
 ## Running the project
 
-See [RUNNING.md](RUNNING.md) for the offline path, full data rebuild, validation and output locations. The figures and summary tables here come from the original validated analysis. The reorganized scripts still need an end-to-end R run.
+See [RUNNING.md](RUNNING.md) for the offline path, full data rebuild, validation and output locations. The figures and summary tables here come from the original validated analysis. The offline analysis, validation, and visualization workflow was successfully executed using reconstructed data inputs. A complete rebuild from live MLB and Baseball Savant sources has not yet been verified.
